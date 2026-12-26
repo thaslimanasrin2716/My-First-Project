@@ -1,36 +1,112 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-    <nav>
-        <h2>My Portfolio</h2>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
+  <header>
+    <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+    <nav id="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
 
-    <section id="home">
-        <h1>Hello, I'm a Web Developer!</h1>
-        <p>Welcome to my personal portfolio.</p>
-        <button>Explore My Work</button>
+    <div class="header-actions">
+      <button id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="tag">WELCOME TO MY WORLD ✨</p>
+        <h1>Hello, I'm a <span>Web Developer.</span></h1>
+        <p class="description">
+          I love creating beautiful websites and turning creative ideas
+          into amazing digital experiences.
+        </p>
+        <a href="#projects" class="btn">Explore My Work →</a>
+      </div>
+      <div class="hero-art">
+        <div class="circle">💜</div>
+        <span class="sparkle one">✦</span>
+        <span class="sparkle two">✧</span>
+      </div>
     </section>
 
     <section id="about">
-        <h2>About Me</h2>
-        <p>I am learning Full Stack Development
-        and building my coding skills.</p>
+      <p class="tag">GET TO KNOW ME</p>
+      <h2>About <span>Me</span></h2>
+      <div class="about-card">
+        <h3>A little about myself 💫</h3>
+        <p>
+          I'm an aspiring web developer passionate about technology,
+          creativity and learning new skills. I enjoy building websites
+          using HTML, CSS and JavaScript.
+        </p>
+      </div>
     </section>
 
     <section id="skills">
-        <h2>My Skills</h2>
-        <p>HTML | CSS | JavaScript | Python | Django</p>
+      <p class="tag">WHAT I KNOW</p>
+      <h2>My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill">🌐 HTML</div>
+        <div class="skill">🎨 CSS</div>
+        <div class="skill">⚡ JavaScript</div>
+        <div class="skill">🐍 Python</div>
+        <div class="skill">💻 C / C++</div>
+        <div class="skill">🚀 GitHub</div>
+      </div>
     </section>
 
+    <section id="projects">
+      <p class="tag">MY CREATIONS</p>
+      <h2>My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <article class="project">
+          <div class="project-icon">🌸</div>
+          <h3>My First Website</h3>
+          <p>My first step into the world of web development.</p>
+          <span class="project-label">HTML • CSS</span>
+        </article>
+
+        <article class="project">
+          <div class="project-icon">💜</div>
+          <h3>Personal Portfolio</h3>
+          <p>A creative space to showcase my skills and projects.</p>
+          <span class="project-label">HTML • CSS • JS</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <p class="tag">LET'S CONNECT</p>
+      <h2>Get In <span>Touch</span></h2>
+      <div class="contact-card">
+        <p>Have an idea or want to connect? I'd love to hear from you!</p>
+        <a class="btn" href="mailto:your@email.com">Say Hello 💌</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with 💜 | My Personal Portfolio</p>
+  </footer>
+
+  <button id="topBtn" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
